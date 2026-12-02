@@ -60,7 +60,7 @@ test('CodeQL and workflow self-audit retain explicit least privilege', () => {
   assert.equal(init.length, 1);
   assert.equal(analyze.length, 1);
   assert.equal(init[0].reference, analyze[0].reference);
-  assert.ok(ci.includes('zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd'));
+  assert.ok(ci.includes('zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1'));
   assert.ok(release.includes('attestations: write # Create provenance'));
   assert.ok(release.includes('id-token: write # Exchange the workflow identity'));
 });
